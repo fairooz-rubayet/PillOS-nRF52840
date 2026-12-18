@@ -9,7 +9,7 @@
 A bare-metal mini OS — no SoftDevice, no Zephyr, no SDK — with a
 preemptive kernel, interactive UART shell, heartbeat LED, and optional
 SSD1306 OLED dashboard. One port in the
-[PillOS family](https://github.com/jayemabu-spec/PillOS); the kernel/shell
+[PillOS family](https://github.com/fairooz-rubayet/PillOS); the kernel/shell
 core is shared, only the board layer differs. See
 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
