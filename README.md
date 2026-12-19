@@ -6,7 +6,7 @@
 ![Kernel: preemptive round-robin](https://img.shields.io/badge/Kernel-preemptive%20round--robin-green.svg)
 
 **PillOS on the Nordic nRF52840 (PCA10056 DK, XIAO BLE Sense, …).**
-A bare-metal mini OS — no SoftDevice, no Zephyr, no SDK — with a
+A bare-metal mini OS, no SoftDevice, no Zephyr, no SDK, with a
 preemptive kernel, interactive UART shell, heartbeat LED, and optional
 SSD1306 OLED dashboard. One port in the
 [PillOS family](https://github.com/fairooz-rubayet/PillOS); the kernel/shell
@@ -83,7 +83,7 @@ are on the edge/header connectors; check your board's pinout.)
 1. Toolchain: `winget install Arm.GnuArmEmbeddedToolchain` (Windows) /
    `apt install gcc-arm-none-eabi` / `brew install --cask gcc-arm-embedded`.
    Or grab `PillOS.bin`/`.hex` from the
-   [latest GitHub Release](../../releases) — no build needed.
+   [latest GitHub Release](../../releases), no build needed.
 2. Build: `python tools/build.py` | `make` |
    `cmake -S . -B build && cmake --build build`.
 3. Flash: `powershell .\tools\flash.ps1` (pyOCD, target `nrf52840_xxaa`,
@@ -126,7 +126,7 @@ docs/ARCHITECTURE.md    how it works + how to extend
 - Bare-metal at `0x0`: incompatible with SoftDevice/MBR-based Nordic
   stacks by design (erase-all required on stock boards).
 - Legacy UART only (datasheet baud constants; 115200 wired). HFXO crystal
-  needed for in-spec baud — boards without one may drift a few percent.
+  needed for in-spec baud, boards without one may drift a few percent.
 - No heap/filesystem/networking in the kernel; shell owns the console;
   tasks that return park forever. Details in
   [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
@@ -140,4 +140,4 @@ gcc -std=c11 -Wall -Wextra -I firmware tests/host_test.c firmware/calc.c -o host
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).

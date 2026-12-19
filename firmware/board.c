@@ -4,8 +4,7 @@
  * The nRF52840 core clock is the 64 MHz HFCLK domain. Nordic's UART
  * datasheet is explicit: the external 32 MHz crystal (HFXO) must run
  * for in-spec baud rates, so board_init starts it and waits (bounded).
- * Boards without a crystal still boot; baud may drift a few percent —
- * the console usually still works at 115200.
+ * Boards without a crystal still boot; baud may drift a few percent, * the console usually still works at 115200.
  */
 #include "board.h"
 #include "nrf52840_regs.h"
